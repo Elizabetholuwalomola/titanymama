@@ -1,0 +1,930 @@
+<body>
+  <div class="container">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generated Page</title>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Titanym - The Semiconductor Redefined</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="global.css">
+  <style id="sections-styles">
+/* CSS for section section:header */
+.site-header {
+  background-color: #ffffff;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img {
+  width: 143px;
+  height: 61px;
+}
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.nav-links a {
+  font-size: 16px;
+  color: var(--color-text-dark);
+  padding: 8px 0;
+}
+.contact-btn {
+  padding: 4px 10px;
+}
+
+@media (max-width: 992px) {
+  .main-nav {
+    gap: 16px;
+  }
+  .nav-links {
+    gap: 16px;
+  }
+  .nav-links a {
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  .nav-links {
+    display: none; /* Simple hide for mobile, would need a hamburger menu for a real site */
+  }
+}
+
+/* CSS for section section:hero */
+.hero-section {
+  display: flex;
+  align-items: center;
+  min-height: 828px;
+  background-image: url('images/15b51f9cb72ec11cc9db0a54c86464b902905442.png');
+  background-size: cover;
+  background-position: center;
+  color: var(--color-text-light);
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 650px; /* To constrain the text width */
+  margin-left: 0;
+}
+.hero-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 72px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.hero-subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 560px;
+}
+@media (max-width: 768px) {
+  .hero-section {
+    min-height: 600px;
+    text-align: center;
+  }
+  .hero-content {
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+  }
+  .hero-title {
+    font-size: 48px;
+  }
+  .hero-subtitle {
+    font-size: 16px;
+  }
+}
+
+/* CSS for section section:why-titanym */
+.why-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.why-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.why-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.why-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.why-points {
+  display: flex;
+  gap: 24px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.why-point-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.why-point-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.why-image {
+  flex: 1;
+}
+.why-image img {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 992px) {
+  .why-container {
+    flex-direction: column;
+    gap: 48px;
+  }
+}
+@media (max-width: 768px) {
+  .why-points {
+    flex-direction: column;
+  }
+  .why-title {
+    font-size: 40px;
+  }
+}
+
+/* CSS for section section:technology */
+.tech-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.tech-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.tech-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+}
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.tech-icon {
+  width: 48px;
+  height: 48px;
+}
+.tech-item-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  margin-top: 8px; /* Visual adjustment */
+}
+@media (max-width: 992px) {
+  .tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
+  }
+}
+@media (max-width: 768px) {
+  .tech-grid {
+    grid-template-columns: 1fr;
+  }
+  .tech-title {
+    font-size: 36px;
+  }
+  .tech-item-title {
+    font-size: 24px;
+  }
+}
+
+/* CSS for section section:products */
+.products-container {
+  display: flex;
+  gap: 80px;
+}
+.products-intro {
+  flex: 0 0 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.products-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+.products-subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.products-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 64px 48px;
+}
+.product-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.product-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+.product-item-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+@media (max-width: 992px) {
+  .products-container {
+    flex-direction: column;
+    gap: 48px;
+  }
+  .products-intro {
+    flex: 1;
+  }
+}
+@media (max-width: 768px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  .products-title {
+    font-size: 40px;
+  }
+  .product-item-title {
+    font-size: 32px;
+  }
+}
+
+/* CSS for section section:markets */
+.markets-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 80px;
+}
+.markets-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+  max-width: 768px;
+}
+.markets-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+}
+.markets-subtitle {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.markets-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.market-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.market-card {
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  overflow: hidden;
+}
+.large-card {
+  display: flex;
+  flex-direction: column;
+}
+.market-card-content-large {
+  padding: 48px;
+}
+.market-card-title-large {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 44px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+.market-row-nested {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+.small-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.market-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 8px;
+}
+.market-card-title-small {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.4;
+}
+.medium-card {
+  display: flex;
+}
+.medium-card img {
+  width: 50%;
+  object-fit: cover;
+}
+.market-card-content-medium {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+@media (max-width: 992px) {
+  .markets-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .market-row-nested {
+    grid-template-columns: 1fr;
+  }
+  .medium-card {
+    flex-direction: column;
+  }
+  .medium-card img {
+    width: 100%;
+    height: 200px;
+  }
+  .market-card-title-large { font-size: 36px; }
+  .market-card-title-small { font-size: 24px; }
+}
+
+/* CSS for section section:prototype */
+.prototype-container {
+  display: flex;
+  gap: 80px;
+}
+.prototype-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.prototype-tagline {
+  font-weight: 600;
+  font-size: 16px;
+}
+.prototype-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+}
+.prototype-actions {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.prototype-actions .btn img {
+  margin-left: 8px;
+}
+.timeline {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+}
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 23px; /* (48px icon width / 2) - 1px border */
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.timeline-item {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+.timeline-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  background-color: var(--color-dark-bg); /* To cover the line */
+}
+.timeline-icon {
+  width: 100%;
+  height: 100%;
+}
+.timeline-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 8px; /* Align text with icon center */
+}
+.timeline-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.4;
+}
+@media (max-width: 992px) {
+  .prototype-container {
+    flex-direction: column;
+    gap: 48px;
+  }
+}
+
+/* CSS for section section:partner */
+.partner-container {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+.partner-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.partner-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+}
+.partner-text {
+  font-size: 18px;
+  line-height: 1.5;
+}
+.partner-image {
+  flex: 1;
+}
+.partner-image img {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 992px) {
+  .partner-container {
+    flex-direction: column-reverse;
+    gap: 48px;
+  }
+}
+
+/* CSS for section section:contact */
+.contact-main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+}
+.contact-top {
+  display: flex;
+  gap: 80px;
+}
+.contact-title-wrapper {
+  flex: 1;
+}
+.contact-title {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.2;
+}
+.contact-info-grid {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 8px 0;
+}
+.contact-info-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+.contact-icon {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+}
+.contact-info-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.contact-info-text h3 {
+  font-family: 'Quicksand', sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.contact-link {
+  text-decoration: underline;
+}
+.contact-map img {
+  border-radius: 16px;
+  width: 100%;
+}
+@media (max-width: 992px) {
+  .contact-top {
+    flex-direction: column;
+    gap: 48px;
+  }
+}
+
+/* CSS for section section:footer */
+.site-footer {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+.footer-logo img {
+  width: 143px;
+  height: 61px;
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+}
+.footer-links a {
+  font-size: 14px;
+  font-weight: 600;
+}
+.footer-divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid var(--border-color);
+  margin-top: 48px; /* Visual adjustment from figma */
+  margin-bottom: 0;
+}
+.footer-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+.legal-links {
+  display: flex;
+  gap: 24px;
+}
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column-reverse;
+    gap: 16px;
+    text-align: center;
+  }
+  .legal-links {
+    flex-direction: column;
+    gap: 8px;
+  }
+  .footer-links {
+    gap: 16px 24px;
+  }
+}
+  </style>
+  <script src="global.js" defer></script>
+</head>
+<body>
+<header id="header" class="site-header">
+  <div class="container header-container">
+    <a href="#" class="logo">
+      <img src="images/129c68a915905f23833915e40ca86ead49b3ea9c.png" alt="Titanym Logo">
+    </a>
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#technology">Technology</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#markets">Markets</a></li>
+        <li><a href="#prototype">Prototype</a></li>
+        <li><a href="#partner-with-us">Partners</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-primary contact-btn">Contact Us</a>
+    </nav>
+  </div>
+</header>
+<section id="hero" class="hero-section">
+  <div class="container hero-content">
+    <h1 class="hero-title">Faster.<br>Cooler.<br>Tougher.<br><br>The Semiconductor Redefined.</h1>
+    <p class="hero-subtitle">From datacenters to deep space, from AR headsets to industrial sensors, Titanym’s single crystal SiGe platform delivers faster, cooler, and more resilient devices than silicon ever could.</p>
+  </div>
+</section>
+<section id="why-titanym" class="section">
+  <div class="container why-container">
+    <div class="why-content">
+      <h2 class="why-title">Why Titanym Exists</h2>
+      <p class="why-text">Silicon has driven decades of innovation, but it’s reaching its limits. Heat, power consumption, and environmental constraints are slowing progress in AI, optics, and rugged electronics.<br><br>Titanym redefines the semiconductor with a single crystal SiGe platform engineered to excel where silicon fails, delivering faster, cooler, and tougher performance for the devices of tomorrow</p>
+      <div class="why-points">
+        <div class="why-point-item">
+          <h3 class="why-point-title">Limitations of Silicon</h3>
+          <p>Heat and environmental stress limit performance in AI and high-reliability electronics.</p>
+        </div>
+        <div class="why-point-item">
+          <h3 class="why-point-title">Our Solution</h3>
+          <p>A platform that stays cool, runs faster, and thrives in conditions that break silicon.</p>
+        </div>
+      </div>
+    </div>
+    <div class="why-image">
+      <img src="images/1fd662b6bd634eae9667ace466a5c1403da2c688.png" alt="A collage of high-tech applications including data centers, VR, and manufacturing.">
+    </div>
+  </div>
+</section>
+<section id="technology" class="section" style="background-color: var(--color-dark-bg); color: var(--color-text-light);">
+  <div class="container tech-container">
+    <h2 class="tech-title">Our Technology Advantage</h2>
+    <div class="tech-grid">
+      <div class="tech-item">
+        <img src="images/9210_50093.svg" alt="Moving icon" class="tech-icon">
+        <h3 class="tech-item-title">4× Faster Carrier Mobility</h3>
+        <p>Processes more data in less time, with dramatically lower power consumption.</p>
+      </div>
+      <div class="tech-item">
+        <img src="images/9210_50097.svg" alt="Heat icon" class="tech-icon">
+        <h3 class="tech-item-title">Wide Temperature & Radiation Tolerance</h3>
+        <p>Performs flawlessly in aerospace, defense, industrial, and other extreme environments.</p>
+      </div>
+      <div class="tech-item">
+        <img src="images/9210_50101.svg" alt="Enable icon" class="tech-icon">
+        <h3 class="tech-item-title">Dual-Function Wafer Capability</h3>
+        <p>Integrates LEDs on one side and solar cells on the other, enabling self-powered devices.</p>
+      </div>
+      <div class="tech-item">
+        <img src="images/9210_50105.svg" alt="Compare icon" class="tech-icon">
+        <h3 class="tech-item-title">High Yield, Lower Cost</h3>
+        <p>Delivers defect-free growth on sapphire or other low-cost substrates for scalable production.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="products" class="section" style="background-color: var(--color-light-bg);">
+  <div class="container products-container">
+    <div class="products-intro">
+      <h2 class="products-title">Explore Our Cutting-Edge Product Lines</h2>
+      <p class="products-subtitle">Discover the future of semiconductors with Titanym's groundbreaking product lines. Each solution is engineered to exceed the limitations of traditional silicon.</p>
+    </div>
+    <div class="products-grid">
+      <div class="product-item">
+        <img src="images/9210_50764.svg" alt="Network node icon" class="product-icon">
+        <h3 class="product-item-title">TitanCore™</h3>
+        <p>AI Processors for Next-Gen Computing<br><br>Unmatched speed and efficiency for datacenters and edge devices, delivering more compute per watt.</p>
+      </div>
+      <div class="product-item">
+        <img src="images/9210_50768.svg" alt="View in AR icon" class="product-icon">
+        <h3 class="product-item-title">SolarView™</h3>
+        <p>Hybrid LED/Solar Wafers for Versatility<br><br>LEDs on one side, solar cells on the other, enabling self-powered AR/VR optics, signage, and portable electronics.</p>
+      </div>
+      <div class="product-item">
+        <img src="images/9210_50772.svg" alt="5G icon" class="product-icon">
+        <h3 class="product-item-title">TitanRF™</h3>
+        <p>High-Frequency Modules for Advanced Connectivity<br><br>Optimized for 6G, satellite, and secure communications with higher bandwidth and lower latency.</p>
+      </div>
+      <div class="product-item">
+        <img src="images/9210_50776.svg" alt="Devices icon" class="product-icon">
+        <h3 class="product-item-title">TitanOptix™</h3>
+        <p>Multi-Layer Hybrid Devices for Integration<br><br>Integrates optical and electronic layers into a single platform for next-generation displays and sensors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="markets" class="section">
+  <div class="container markets-container">
+    <div class="markets-intro">
+      <h2 class="markets-title">Markets We Serve</h2>
+      <p class="markets-subtitle">Titanym’s single crystal SiGe platform powers innovation across industries, delivering faster, cooler, and more resilient devices where performance matters most.</p>
+    </div>
+    <div class="markets-grid">
+      <div class="market-col">
+        <div class="market-card large-card">
+          <div class="market-card-content-large">
+            <h3 class="market-card-title-large">AI & Big Tech Compute</h3>
+            <p>High-performance, low-power chips for hyperscale data centers and edge AI deployments.</p>
+          </div>
+          <img src="images/28d252d77e29f5e60b75c46c011d432d915b6684.png" alt="Abstract image of a data center hallway.">
+        </div>
+        <div class="market-row-nested">
+          <div class="market-card small-card">
+            <img src="images/9210_50816.svg" alt="Cell tower icon" class="market-icon">
+            <h3 class="market-card-title-small">Telecom & Connectivity</h3>
+            <p>High-frequency modules for 6G, satellite internet, and ultra-low-latency optical networks.</p>
+          </div>
+          <div class="market-card small-card">
+            <img src="images/9210_50820.svg" alt="Power icon" class="market-icon">
+            <h3 class="market-card-title-small">Industrial & Energy Systems</h3>
+            <p>Reliable, high-efficiency electronics for automation, sensing, and power generation in demanding environments.</p>
+          </div>
+        </div>
+      </div>
+      <div class="market-col">
+        <div class="market-card medium-card">
+          <img src="images/e803de04f48e1c0c1f979c16a29f5093e145f225.png" alt="A collection of consumer electronics.">
+          <div class="market-card-content-medium">
+            <h3 class="market-card-title-small">Consumer Electronics</h3>
+            <p>Longer battery life and enhanced performance for wearables, AR/VR headsets, and mobile devices.</p>
+          </div>
+        </div>
+        <div class="market-card large-card">
+          <div class="market-card-content-large">
+            <h3 class="market-card-title-large">Aerospace & Defense</h3>
+            <p>Ruggedized, radiation-tolerant electronics for mission-critical applications.</p>
+          </div>
+          <img src="images/27a4e847c2d031cc40c2e1f2abcab7fb30bfd62a.png" alt="Fighter jets in a hangar.">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="prototype" class="section" style="background-color: var(--color-dark-bg); color: var(--color-text-light);">
+  <div class="container prototype-container">
+    <div class="prototype-content">
+      <span class="prototype-tagline">Tagline</span>
+      <h2 class="prototype-title">The Road to Prototype</h2>
+      <div class="prototype-actions">
+        <a href="#" class="btn btn-secondary">Button</a>
+        <a href="#" class="btn">Button <img src="images/I9210_50602_4179_9009.svg" alt="chevron right"></a>
+      </div>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-icon-wrapper"><img src="images/9210_50606.svg" alt="icon" class="timeline-icon"></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Collaborative Efforts</h3>
+          <p>Partnering with leading foundries to innovate and produce groundbreaking semiconductor technologies.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-icon-wrapper"><img src="images/9210_50613.svg" alt="icon" class="timeline-icon"></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Timeline Overview</h3>
+          <p>Expect demo-ready prototypes in just 4–6 months from our initial engagement.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-icon-wrapper"><img src="images/9210_50620.svg" alt="icon" class="timeline-icon"></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Join Us</h3>
+          <p>Explore partnership opportunities for joint development and strategic supply arrangements.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-icon-wrapper"><img src="images/9210_50627.svg" alt="icon" class="timeline-icon"></div>
+        <div class="timeline-content">
+          <h3 class="timeline-title">Get Involved</h3>
+          <p>Reach out to learn how we can work together on innovative projects.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="partner-with-us" class="section" style="background-color: var(--color-light-bg);">
+  <div class="container partner-container">
+    <div class="partner-content">
+      <h2 class="partner-title">Partner With Us</h2>
+      <p class="partner-text">Titanym is open to joint development, strategic supply partnerships, and early customer engagements.</p>
+      <div class="partner-action">
+        <a href="#contact" class="btn btn-primary">Contact</a>
+      </div>
+    </div>
+    <div class="partner-image">
+      <img src="images/5b75d44620f68fcb58857011982cf5956f2a79c4.png" alt="Abstract image representing partnership and technology.">
+    </div>
+  </div>
+</section>
+<section id="contact" class="section">
+  <div class="container contact-main-container">
+    <div class="contact-top">
+      <div class="contact-title-wrapper">
+        <h2 class="contact-title">Get in Touch</h2>
+      </div>
+      <div class="contact-info-grid">
+        <div class="contact-info-item">
+          <img src="images/9210_50927.svg" alt="Email icon" class="contact-icon">
+          <div class="contact-info-text">
+            <h3>Email</h3>
+            <a href="mailto:founder@titanym.com" class="contact-link">founder@titanym.com</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <img src="images/9210_50932.svg" alt="Phone icon" class="contact-icon">
+          <div class="contact-info-text">
+            <h3>Let’s Talk</h3>
+            <p>We’re happy to discuss collaborations, co-investment, or new ideas, just drop a line.</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <img src="images/9210_50937.svg" alt="Location icon" class="contact-icon">
+          <div class="contact-info-text">
+            <h3>Where We Build</h3>
+            <p>Based in California. Building globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="contact-map">
+      <img src="images/74a6b5fb6adeea99e13d242b3daf24c7a308a7f7.png" alt="Image of a satellite orbiting Earth, representing global reach.">
+    </div>
+  </div>
+</section>
+<footer id="footer" class="site-footer" style="background-color: var(--color-light-bg);">
+  <div class="container footer-container">
+    <div class="footer-top">
+      <a href="#" class="footer-logo">
+        <img src="images/129c68a915905f23833915e40ca86ead49b3ea9c.png" alt="Titanym Logo">
+      </a>
+      <nav class="footer-nav">
+        <ul class="footer-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#technology">Technology</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#markets">Markets</a></li>
+          <li><a href="#prototype">Prototype</a></li>
+          <li><a href="#partner-with-us">Partners</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom">
+      <p class="copyright">© 2025 Titanym. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies Settings</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+  </div>
+</body>
